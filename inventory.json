@@ -11,10 +11,30 @@
       "count": 4
     },
     {
+      "letter": "I",
+      "count": 16
+    },
+    {
+      "letter": "J",
+      "count": 13
+    },
+    {
+      "letter": "K",
+      "count": 8
+    },
+    {
       "letter": "M",
       "count": 4
+    },
+    {
+      "letter": "P",
+      "count": 6
+    },
+    {
+      "letter": "Q",
+      "count": 7
     }
   ],
-  "revision": 18,
-  "updatedAt": "2026-12-11T10:39:04.760Z"
+  "revision": 19,
+  "updatedAt": "2026-12-11T10:39:40.276Z"
 }
