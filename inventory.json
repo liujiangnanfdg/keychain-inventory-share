@@ -1,7 +1,16 @@
 {
   "app": "keychain-inventory-public",
-  "version": 1,
-  "counts": [6,4,0,1,2,0,1,0,16,13,8,0,4,0,0,6,7,3,3,8,0,3,0,0,0,0],
-  "revision": 5,
-  "updatedAt": "2026-12-10T19:46:32.082Z"
+  "version": 2,
+  "items": [
+    {
+      "letter": "A",
+      "count": 6
+    },
+    {
+      "letter": "B",
+      "count": 4
+    }
+  ],
+  "revision": 7,
+  "updatedAt": "2026-12-11T09:11:44.861Z"
 }
