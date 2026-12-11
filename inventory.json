@@ -13,8 +13,12 @@
     {
       "letter": "M",
       "count": 4
+    },
+    {
+      "letter": "U",
+      "count": 0
     }
   ],
-  "revision": 14,
-  "updatedAt": "2026-12-11T10:23:26.879Z"
+  "revision": 15,
+  "updatedAt": "2026-12-11T10:38:20.467Z"
 }
