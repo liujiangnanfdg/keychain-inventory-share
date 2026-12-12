@@ -20,7 +20,7 @@
     },
     {
       "letter": "K",
-      "count": 8
+      "count": 6
     },
     {
       "letter": "M",
@@ -39,6 +39,6 @@
       "count": 5
     }
   ],
-  "revision": 25,
-  "updatedAt": "2026-12-12T10:41:25.224Z"
+  "revision": 26,
+  "updatedAt": "2026-12-12T10:41:30.676Z"
 }
