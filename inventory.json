@@ -4,7 +4,7 @@
   "items": [
     {
       "letter": "A",
-      "count": 5
+      "count": 4
     },
     {
       "letter": "B",
@@ -39,6 +39,6 @@
       "count": 5
     }
   ],
-  "revision": 23,
-  "updatedAt": "2026-12-12T10:41:13.295Z"
+  "revision": 24,
+  "updatedAt": "2026-12-12T10:41:17.036Z"
 }
