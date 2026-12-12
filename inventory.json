@@ -8,7 +8,7 @@
     },
     {
       "letter": "B",
-      "count": 4
+      "count": 2
     },
     {
       "letter": "I",
@@ -39,6 +39,6 @@
       "count": 5
     }
   ],
-  "revision": 24,
-  "updatedAt": "2026-12-12T10:41:17.036Z"
+  "revision": 25,
+  "updatedAt": "2026-12-12T10:41:25.224Z"
 }
