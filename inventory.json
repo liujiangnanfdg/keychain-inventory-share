@@ -7,10 +7,6 @@
       "count": 4
     },
     {
-      "letter": "B",
-      "count": 2
-    },
-    {
       "letter": "I",
       "count": 14
     },
@@ -35,6 +31,6 @@
       "count": 4
     }
   ],
-  "revision": 31,
-  "updatedAt": "2026-12-13T15:30:06.376Z"
+  "revision": 32,
+  "updatedAt": "2026-12-13T15:30:33.135Z"
 }
