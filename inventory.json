@@ -27,6 +27,10 @@
       "count": 12
     },
     {
+      "letter": "O",
+      "count": 6
+    },
+    {
       "letter": "P",
       "count": 7
     },
@@ -35,10 +39,22 @@
       "count": 5
     },
     {
+      "letter": "R",
+      "count": 6
+    },
+    {
+      "letter": "S",
+      "count": 8
+    },
+    {
       "letter": "T",
       "count": 6
+    },
+    {
+      "letter": "X",
+      "count": 7
     }
   ],
-  "revision": 54,
-  "updatedAt": "2026-12-21T15:55:10.399Z"
+  "revision": 55,
+  "updatedAt": "2026-12-21T15:56:02.367Z"
 }
