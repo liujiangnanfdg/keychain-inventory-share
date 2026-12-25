@@ -61,14 +61,10 @@
     {
       "letter": "X",
       "count": 7
-    },
-    {
-      "letter": "Z",
-      "count": 1
     }
   ],
-  "revision": 62,
-  "updatedAt": "2026-12-25T10:47:22.514Z",
+  "revision": 63,
+  "updatedAt": "2026-12-25T10:47:49.563Z",
   "collection": [
     {
       "letter": "B",
@@ -109,6 +105,10 @@
     {
       "letter": "Y",
       "count": 0
+    },
+    {
+      "letter": "Z",
+      "count": 1
     }
   ]
 }
