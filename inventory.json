@@ -51,12 +51,20 @@
       "count": 6
     },
     {
+      "letter": "U",
+      "count": 8
+    },
+    {
+      "letter": "V",
+      "count": 8
+    },
+    {
       "letter": "X",
       "count": 7
     }
   ],
-  "revision": 58,
-  "updatedAt": "2026-12-24T12:35:37.112Z",
+  "revision": 59,
+  "updatedAt": "2026-12-25T08:02:56.739Z",
   "collection": [
     {
       "letter": "B",
@@ -89,14 +97,6 @@
     {
       "letter": "L",
       "count": 0
-    },
-    {
-      "letter": "U",
-      "count": 8
-    },
-    {
-      "letter": "V",
-      "count": 8
     },
     {
       "letter": "W",
